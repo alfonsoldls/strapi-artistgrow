@@ -15,4 +15,10 @@ export default ({ env }) => ({
             },
         },
     },
+    // AÑADE ESTA SECCIÓN NUEVA:
+    'users-permissions': {
+        config: {
+            jwtSecret: env('JWT_SECRET'),
+        },
+    },
 });
