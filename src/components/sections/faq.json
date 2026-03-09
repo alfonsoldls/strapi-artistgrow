@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_sections_faqs",
+  "info": {
+    "displayName": "FAQ"
+  },
+  "options": {},
+  "attributes": {
+    "Faq": {
+      "type": "component",
+      "component": "fa-qs.faq",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

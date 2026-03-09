@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_sections_why_uses",
+  "info": {
+    "displayName": "why-us",
+    "icon": "arrowDown"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "parrafoitem": {
+      "type": "component",
+      "component": "ui.paragraph",
+      "repeatable": true
+    },
+    "cta": {
+      "type": "component",
+      "component": "ui.button",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

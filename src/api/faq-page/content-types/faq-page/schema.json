@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "faq_pages",
+  "info": {
+    "singularName": "faq-page",
+    "pluralName": "faq-pages",
+    "displayName": "Faq Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "component": "seo.metadata",
+      "repeatable": false
+    },
+    "FAQs": {
+      "type": "component",
+      "component": "sections.faq",
+      "repeatable": false
+    }
+  }
+}

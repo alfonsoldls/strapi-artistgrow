@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_fa_qs_faqs",
+  "info": {
+    "displayName": "faq",
+    "icon": "rotate"
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "text",
+      "required": true
+    },
+    "answer": {
+      "type": "text",
+      "required": true
+    }
+  },
+  "config": {}
+}
